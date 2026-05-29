@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дилеры — Volkswagen в Беларуси</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-dealers">
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <a href="index.html">На главную</a>
+        <a href="index.html#contacts">Контакты</a>
+        <a href="dealers.html">Дилеры</a>
+        <a href="#">Карта сайта</a>
+        <form class="header-search" role="search">
+          <input type="search" name="q" placeholder="Поиск..." aria-label="Поиск по сайту">
+          <button type="submit" aria-label="Найти">&#128269;</button>
+        </form>
+      </div>
+    </div>
+    <div class="container header-main">
+      <a href="index.html" class="logo" aria-label="Volkswagen">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/500px-Volkswagen_logo_2019.svg.png" alt="Volkswagen" class="logo__img">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">&#9776;</button>
+      <ul class="nav-primary">
+        <li class="has-dropdown">
+          <a href="index.html#models">Модели</a>
+          <div class="nav-dropdown">
+            <a href="index.html#models">Polo</a>
+            <a href="index.html#models">Golf</a>
+            <a href="index.html#models">Tiguan</a>
+            <a href="index.html#models">Passat</a>
+          </div>
+        </li>
+        <li class="has-dropdown">
+          <a href="index.html#offers">Спецпредложения</a>
+          <div class="nav-dropdown">
+            <a href="index.html#offers">Акции месяца</a>
+            <a href="index.html#offers">Trade-in</a>
+          </div>
+        </li>
+        <li class="has-dropdown">
+          <a href="#">Сервис</a>
+          <div class="nav-dropdown">
+            <a href="#">ТО и ремонт</a>
+            <a href="#">Запчасти</a>
+            <a href="#">Замена масла</a>
+          </div>
+        </li>
+        <li><a href="#">Авто с пробегом</a></li>
+        <li><a href="#">Мир Volkswagen</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="dealers.html" class="btn-header btn-header--filled">&#128205; Дилеры</a>
+        <a href="test-drive.html" class="btn-header">&#128663; Тест-драйв</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Хлебные крошки">
+    <div class="container">
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Дилеры Volkswagen</h1>
+      <p>Официальная сеть дилерских центров в Беларуси: продажа, сервис и автомобили с пробегом</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="page-content">
+      <div class="container">
+        <div class="dealers-info animate-on-scroll">
+          <div class="dealers-info__item">
+            <strong>5</strong>
+            <span>дилерских центров</span>
+          </div>
+          <div class="dealers-info__item">
+            <strong>4</strong>
+            <span>города Беларуси</span>
+          </div>
+          <div class="dealers-info__item">
+            <strong>7</strong>
+            <span>дней в неделю — сервис</span>
+          </div>
+        </div>
+
+        <div class="dealers-toolbar">
+          <label>
+            Город
+            <select id="filter-city">
+              <option value="all">Все города</option>
+              <option value="minsk">Минск</option>
+              <option value="brest">Брест</option>
+              <option value="gomel">Гомель</option>
+              <option value="vitebsk">Витебск</option>
+            </select>
+          </label>
+          <label>
+            Услуги
+            <select id="filter-service">
+              <option value="all">Все услуги</option>
+              <option value="sales">Продажа новых авто</option>
+              <option value="service">Сервис и ТО</option>
+              <option value="used">Авто с пробегом</option>
+            </select>
+          </label>
+          <label>
+            Поиск
+            <input type="search" id="filter-search" placeholder="Название или адрес...">
+          </label>
+          <p class="dealer-count" id="dealer-count">Найдено дилеров: 5</p>
+        </div>
+
+        <div class="dealers-layout">
+          <div class="dealer-list" id="dealer-list">
+            <article class="dealer-card" data-id="1" data-city="minsk" data-services="sales,service,used">
+              <div class="dealer-card__header">
+                <h3>VW Центр Минск — Север</h3>
+                <span class="tag">Минск</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Продажа</span>
+                <span class="tag">Сервис</span>
+                <span class="tag tag--orange">С пробегом</span>
+              </div>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128205;</span> ул. Независимости, 100, 220030, Минск</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128222;</span> +375 (17) 200-11-11</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128339;</span> Пн–Сб: 9:00–20:00, Вс: 10:00–18:00</p>
+              <div class="dealer-card__actions">
+                <a href="test-drive.html?dealer=1" class="btn btn--primary btn--sm">Тест-драйв</a>
+                <a href="tel:+375172001111" class="btn btn--outline btn--sm">Позвонить</a>
+                <a href="#" class="btn btn--outline btn--sm">Маршрут</a>
+              </div>
+            </article>
+
+            <article class="dealer-card" data-id="2" data-city="minsk" data-services="sales,service">
+              <div class="dealer-card__header">
+                <h3>VW Центр Минск — Юг</h3>
+                <span class="tag">Минск</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Продажа</span>
+                <span class="tag">Сервис</span>
+              </div>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128205;</span> пр. Победителей, 45, 220020, Минск</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128222;</span> +375 (17) 200-22-22</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128339;</span> Пн–Сб: 9:00–20:00</p>
+              <div class="dealer-card__actions">
+                <a href="test-drive.html?dealer=2" class="btn btn--primary btn--sm">Тест-драйв</a>
+                <a href="tel:+375172002222" class="btn btn--outline btn--sm">Позвонить</a>
+                <a href="#" class="btn btn--outline btn--sm">Маршрут</a>
+              </div>
+            </article>
+
+            <article class="dealer-card" data-id="3" data-city="brest" data-services="sales,service">
+              <div class="dealer-card__header">
+                <h3>VW Брест</h3>
+                <span class="tag">Брест</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Продажа</span>
+                <span class="tag">Сервис</span>
+              </div>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128205;</span> ул. Московская, 280, 224000, Брест</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128222;</span> +375 (162) 55-33-33</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128339;</span> Пн–Пт: 9:00–19:00, Сб: 10:00–16:00</p>
+              <div class="dealer-card__actions">
+                <a href="test-drive.html?dealer=3" class="btn btn--primary btn--sm">Тест-драйв</a>
+                <a href="tel:+375162553333" class="btn btn--outline btn--sm">Позвонить</a>
+                <a href="#" class="btn btn--outline btn--sm">Маршрут</a>
+              </div>
+            </article>
+
+            <article class="dealer-card" data-id="4" data-city="gomel" data-services="sales,used">
+              <div class="dealer-card__header">
+                <h3>VW Гомель</h3>
+                <span class="tag">Гомель</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Продажа</span>
+                <span class="tag tag--orange">С пробегом</span>
+              </div>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128205;</span> ул. Барыкина, 12, 246000, Гомель</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128222;</span> +375 (232) 77-44-44</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128339;</span> Пн–Сб: 9:00–18:00</p>
+              <div class="dealer-card__actions">
+                <a href="test-drive.html?dealer=4" class="btn btn--primary btn--sm">Тест-драйв</a>
+                <a href="tel:+375232774444" class="btn btn--outline btn--sm">Позвонить</a>
+                <a href="#" class="btn btn--outline btn--sm">Маршрут</a>
+              </div>
+            </article>
+
+            <article class="dealer-card" data-id="5" data-city="vitebsk" data-services="sales,service,used">
+              <div class="dealer-card__header">
+                <h3>VW Витебск</h3>
+                <span class="tag">Витебск</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Продажа</span>
+                <span class="tag">Сервис</span>
+                <span class="tag tag--orange">С пробегом</span>
+              </div>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128205;</span> ул. Ленина, 55, 210000, Витебск</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128222;</span> +375 (212) 66-55-55</p>
+              <p class="dealer-card__meta"><span class="dealer-card__meta-icon">&#128339;</span> Пн–Сб: 9:00–19:00</p>
+              <div class="dealer-card__actions">
+                <a href="test-drive.html?dealer=5" class="btn btn--primary btn--sm">Тест-драйв</a>
+                <a href="tel:+375212665555" class="btn btn--outline btn--sm">Позвонить</a>
+                <a href="#" class="btn btn--outline btn--sm">Маршрут</a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="dealer-map" aria-label="Карта дилеров">
+            <div class="dealer-map__inner">
+              <div class="dealer-map__bg" aria-hidden="true"></div>
+              <span class="map-pin" data-dealer-id="1" style="top:42%;left:48%" title="Минск — Север"></span>
+              <span class="map-pin" data-dealer-id="2" style="top:48%;left:52%" title="Минск — Юг"></span>
+              <span class="map-pin" data-dealer-id="3" style="top:72%;left:18%" title="Брест"></span>
+              <span class="map-pin" data-dealer-id="4" style="top:58%;left:78%" title="Гомель"></span>
+              <span class="map-pin" data-dealer-id="5" style="top:22%;left:62%" title="Витебск"></span>
+              <p class="dealer-map__hint">Нажмите на метку, чтобы найти дилера в списке слева</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <div class="container cta-strip__inner">
+        <h2>Хотите прокатиться на Volkswagen?</h2>
+        <a href="test-drive.html" class="btn btn--primary">Записаться на тест-драйв</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Модели</h4>
+          <ul>
+            <li><a href="index.html#models">Polo</a></li>
+            <li><a href="index.html#models">Golf</a></li>
+            <li><a href="index.html#models">Tiguan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Покупателям</h4>
+          <ul>
+            <li><a href="dealers.html">Дилеры</a></li>
+            <li><a href="test-drive.html">Тест-драйв</a></li>
+            <li><a href="index.html#offers">Спецпредложения</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Сервис</h4>
+          <ul>
+            <li><a href="#">Запись на ТО</a></li>
+            <li><a href="#">Запчасти</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>+375 (17) 000-00-00</li>
+            <li>info@volkswagen.by</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Volkswagen в Беларуси. Учебный макет.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Наверх">&#8593;</button>
+
+  <div class="cookie-notice" role="dialog" aria-label="Cookies">
+    <span>Мы используем cookie для улучшения работы сайта.</span>
+    <button type="button" class="cookie-notice__accept">Принять</button>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="search-widget.js"></script>
+  <script src="dealers-filter.js"></script>
+</body>
+</html>
